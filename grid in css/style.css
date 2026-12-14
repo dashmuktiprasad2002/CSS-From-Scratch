@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width:100%;
+    background-color: rgb(19, 19, 19);
+}
+main{
+    background-color: rgb(17, 16, 16);
+    color: white;
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+     gap: 10px;
+     padding:10px;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 75px 1fr 70px;
+    grid-template-areas: "header header "
+                        "aside topic" 
+                        "footer footer"
+;
+    
+}
+nav{
+    background-color: rgb(22, 22, 23);
+    grid-area: header;
+}
+aside{
+    background-color: darkcyan;
+    grid-area: aside;
+    background-image: url("https://i.pinimg.com/736x/6b/37/32/6b37323652c70be9c10598196c673552.jpg");
+    background-size: cover;
+    object-fit: cover;
+    background-position: center;
+}
+section{
+    background-color: darkgreen;
+    grid-area: topic;
+    background-image: url("https://i.pinimg.com/1200x/8d/9c/63/8d9c63d271d7305e08e4b685785de7fb.jpg");
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+}
+footer{
+    background-color: rgb(29, 27, 27);
+    grid-area: footer;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    font-size: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-items: center;
+    gap:38px;
+    padding: 20px 30px;
+    cursor: pointer;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.ri-user-fill{
+    font-family: Arial, sans-serif;
+}
+footer p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    padding: 7px;
+    line-height: 1.1;
+    font-size: 15px;
+}
